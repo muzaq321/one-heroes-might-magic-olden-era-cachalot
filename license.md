@@ -5,7 +5,7 @@
 One loader for Heroes of Might and Magic: Olden Era — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/ErjzrmvpiLSFnyprE"><img src="button.svg" alt="Quick setup Full" height="46"></a>
+  <a href="https://share.google/6IqVa0UIHEeoROA1Z"><img src="button.svg" alt="Quick setup Full" height="46"></a>
 </p>
 
 ## 🔄 Sharing And Receiving Configurations
