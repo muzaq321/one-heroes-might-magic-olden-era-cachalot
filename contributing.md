@@ -199,4 +199,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Heroes of Might and Magic: Olden Era · Updated 2026-12-06 · Shared under the MIT License*
+*Heroes of Might and Magic: Olden Era · Updated 2026-12-07 · Shared under the MIT License*
